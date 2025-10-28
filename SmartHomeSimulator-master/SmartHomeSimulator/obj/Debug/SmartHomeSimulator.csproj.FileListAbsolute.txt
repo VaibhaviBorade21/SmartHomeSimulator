@@ -1,0 +1,17 @@
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\bin\Debug\SmartHomeSimulator.exe.config
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\bin\Debug\SmartHomeSimulator.exe
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\bin\Debug\SmartHomeSimulator.pdb
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\obj\Debug\SmartHomeSimulator.csproj.AssemblyReference.cache
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\obj\Debug\SmartHomeSimulator.AdditionalResources.resources
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\obj\Debug\SmartHomeSimulator.Controls.ctlAirConditioner.resources
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\obj\Debug\SmartHomeSimulator.Controls.ctlBulb.resources
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\obj\Debug\SmartHomeSimulator.Controls.ctlCDPlayer.resources
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\obj\Debug\SmartHomeSimulator.Controls.ctlWindow.resources
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\obj\Debug\SmartHomeSimulator.ctlTestDirectPacket.resources
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\obj\Debug\SmartHomeSimulator.Test.ctlTestSocketPacket.resources
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\obj\Debug\SmartHomeSimulator.ViewForm.resources
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\obj\Debug\SmartHomeSimulator.Properties.Resources.resources
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\obj\Debug\SmartHomeSimulator.csproj.GenerateResource.cache
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\obj\Debug\SmartHomeSimulator.csproj.CoreCompileInputs.cache
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\obj\Debug\SmartHomeSimulator.exe
+C:\Users\samru\Downloads\SmartHomeSimulator-master\SmartHomeSimulator-master\SmartHomeSimulator\obj\Debug\SmartHomeSimulator.pdb
